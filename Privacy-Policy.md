@@ -89,7 +89,7 @@ The CAN SPAM Act is a law that sets the rules for commercial email, establishes 
 
 If there are any questions regarding this privacy policy, you may contact us using the information below:
 
-- cooperka92@gmail.com
+- developer.kac@gmail.com
 - <https://github.com/cooperka/SearchSMS/issues>
 
 ---
